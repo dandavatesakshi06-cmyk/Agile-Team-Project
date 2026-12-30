@@ -8,7 +8,7 @@ This project is developed as part of an Agile Practical assignment.
 It is designed to manage student activities,event registrations and participation records.
 ## Team Members
 Pratiksha Bhosale-Team Coordinator
-Aditya Chaudhari-Fronted Developer
+Aditya Chaudhari-Frontend Developer
 Shweta Dalimbkar-Backend Developer
 Sakshi Dandavate-Database Designer
 Aditya Dandavate-Testing and Documentation
